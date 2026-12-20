@@ -1,0 +1,29 @@
+{
+  "format": "sushi-dsv41-loop-v1",
+  "core": [
+    24,
+    36
+  ],
+  "coda": [
+    36,
+    37,
+    38,
+    39
+  ],
+  "passes": 3,
+  "entry_rank": 384,
+  "hidden": 5120,
+  "hc_mult": 4,
+  "lora_rank": 64,
+  "lora_scale": 1.0,
+  "control": false,
+  "untied_p0": true,
+  "v2": {
+    "pass_conditioned": false,
+    "pass_film": false,
+    "pass_lora_delta": false,
+    "halting_head": false,
+    "untied_p0": true,
+    "max_depth": 4
+  }
+}

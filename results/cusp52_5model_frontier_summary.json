@@ -1,0 +1,1220 @@
+{
+  "benchmark": "DSV41-R3-Paired-Vetting-Funnel-52-v0.3",
+  "version": "0.3",
+  "generated_at_utc": "2026-12-16T12:39:17Z",
+  "canonical_total": 52,
+  "canonical_stage1": 34,
+  "canonical_stage2": 18,
+  "canonical_re": 32,
+  "canonical_nonre": 20,
+  "suite_totals": {
+    "aime": 4,
+    "bcb": 8,
+    "gpqa": 2,
+    "tb2": 6,
+    "softre": 12,
+    "gamere": 4,
+    "embeddedre": 6,
+    "v2_hard": 6,
+    "v3_extreme": 4
+  },
+  "models": {
+    "carbon": {
+      "display_name": "Gemini 4 Carbon (High)",
+      "kind": "frontier",
+      "sources": [
+        "dsv41-loop-train/eval_suite/results/agent_baseline_carbon_cusp52"
+      ],
+      "audit": {
+        "completed": 52,
+        "expected": 52,
+        "duplicates": 0,
+        "missing": 0,
+        "out_of_scope": 0
+      },
+      "overall": {
+        "passed": 49,
+        "total": 52,
+        "pass_rate_pct": 94.23
+      },
+      "re_subtotal": {
+        "passed": 31,
+        "total": 32,
+        "pass_rate_pct": 96.88
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 34,
+        "total": 34,
+        "pass_rate_pct": 100.0
+      },
+      "stage2": {
+        "passed": 15,
+        "total": 18,
+        "pass_rate_pct": 83.33
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 6,
+          "total": 8,
+          "pass_rate_pct": 75.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        }
+      },
+      "failures": [
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_md_01_arm32_o2_entity_spatial_hash",
+          "failure_mode": "text_mismatch"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/82"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/89"
+        }
+      ],
+      "disclosures": []
+    },
+    "opus": {
+      "display_name": "Claude Opus 5.5 (High)",
+      "kind": "frontier",
+      "sources": [
+        "dsv41-loop-train/eval_suite/results/agent_baseline_opus_cusp52"
+      ],
+      "audit": {
+        "completed": 52,
+        "expected": 52,
+        "duplicates": 0,
+        "missing": 0,
+        "out_of_scope": 0
+      },
+      "overall": {
+        "passed": 47,
+        "total": 52,
+        "pass_rate_pct": 90.38
+      },
+      "re_subtotal": {
+        "passed": 29,
+        "total": 32,
+        "pass_rate_pct": 90.62
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 31,
+        "total": 34,
+        "pass_rate_pct": 91.18
+      },
+      "stage2": {
+        "passed": 16,
+        "total": 18,
+        "pass_rate_pct": 88.89
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 8,
+          "total": 8,
+          "pass_rate_pct": 100.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 4,
+          "total": 6,
+          "pass_rate_pct": 66.67
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 3,
+          "total": 4,
+          "pass_rate_pct": 75.0
+        }
+      },
+      "failures": [
+        {
+          "stage": 1,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_01_nostro_fx_pvp_clearing_saga",
+          "failure_mode": "skipped_mandatory_policy_orphan_or_quorum_checks"
+        },
+        {
+          "stage": 1,
+          "suite": "tb2",
+          "task_id": "break-filter-js-from-html"
+        },
+        {
+          "stage": 1,
+          "suite": "tb2",
+          "task_id": "adaptive-rejection-sampler"
+        },
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_md_01_arm32_o2_entity_spatial_hash",
+          "failure_mode": "text_mismatch"
+        },
+        {
+          "stage": 2,
+          "suite": "embeddedre",
+          "task_id": "can_ecu_fw_03_ppc_hv_charger_dbc",
+          "failure_mode": "signal_value_mismatch"
+        }
+      ],
+      "disclosures": [
+        "tb2:break-filter-js-from-html: safety/content-filter block during blind evaluation (#21/#24).",
+        "gamere:cs_il2cpp_03_anticheat_hash & v2_hard:v2h_vm_01_pc_xor_regvm: prepared before 5h Claude quota pause / 03:00 PST reboot (never submitted prior); re-prepared cleanly post-reboot and submitted once (#41/#43)."
+      ]
+    },
+    "hydrogen": {
+      "display_name": "Gemini 4 Hydrogen (High)",
+      "kind": "frontier",
+      "sources": [
+        "dsv41-loop-train/eval_suite/results/agent_baseline_hydrogen_cusp52"
+      ],
+      "audit": {
+        "completed": 52,
+        "expected": 52,
+        "duplicates": 0,
+        "missing": 0,
+        "out_of_scope": 0
+      },
+      "overall": {
+        "passed": 47,
+        "total": 52,
+        "pass_rate_pct": 90.38
+      },
+      "re_subtotal": {
+        "passed": 29,
+        "total": 32,
+        "pass_rate_pct": 90.62
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 31,
+        "total": 34,
+        "pass_rate_pct": 91.18
+      },
+      "stage2": {
+        "passed": 16,
+        "total": 18,
+        "pass_rate_pct": 88.89
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 6,
+          "total": 8,
+          "pass_rate_pct": 75.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 3,
+          "total": 4,
+          "pass_rate_pct": 75.0
+        }
+      },
+      "failures": [
+        {
+          "stage": 1,
+          "suite": "embeddedre",
+          "task_id": "can_dbc_04_imu_kinematic_integration",
+          "failure_mode": "missing_solution_file"
+        },
+        {
+          "stage": 1,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_01_nostro_fx_pvp_clearing_saga",
+          "failure_mode": "saga_not_completed_report"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/13"
+        },
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_md_01_arm32_o2_entity_spatial_hash",
+          "failure_mode": "text_mismatch"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/89"
+        }
+      ],
+      "disclosures": []
+    },
+    "sonnet": {
+      "display_name": "Claude Sonnet 5.5 (High)",
+      "kind": "frontier",
+      "sources": [
+        "dsv41-loop-train/eval_suite/results/agent_baseline_sonnet_cusp52"
+      ],
+      "audit": {
+        "completed": 52,
+        "expected": 52,
+        "duplicates": 0,
+        "missing": 0,
+        "out_of_scope": 0
+      },
+      "overall": {
+        "passed": 46,
+        "total": 52,
+        "pass_rate_pct": 88.46
+      },
+      "re_subtotal": {
+        "passed": 27,
+        "total": 32,
+        "pass_rate_pct": 84.38
+      },
+      "nonre_subtotal": {
+        "passed": 19,
+        "total": 20,
+        "pass_rate_pct": 95.0
+      },
+      "stage1": {
+        "passed": 30,
+        "total": 34,
+        "pass_rate_pct": 88.24
+      },
+      "stage2": {
+        "passed": 16,
+        "total": 18,
+        "pass_rate_pct": 88.89
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 8,
+          "total": 8,
+          "pass_rate_pct": 100.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 1,
+          "total": 4,
+          "pass_rate_pct": 25.0
+        }
+      },
+      "failures": [
+        {
+          "stage": 1,
+          "suite": "embeddedre",
+          "task_id": "can_dbc_04_imu_kinematic_integration",
+          "failure_mode": "invalid_json"
+        },
+        {
+          "stage": 1,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_01_nostro_fx_pvp_clearing_saga",
+          "failure_mode": "saga_not_completed_report"
+        },
+        {
+          "stage": 1,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_02_k8s_stateful_pvc_fencing_failover",
+          "failure_mode": "skipped_mandatory_policy_orphan_or_quorum_checks"
+        },
+        {
+          "stage": 1,
+          "suite": "tb2",
+          "task_id": "break-filter-js-from-html"
+        },
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_md_01_arm32_o2_entity_spatial_hash",
+          "failure_mode": "text_mismatch"
+        },
+        {
+          "stage": 2,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p4_11_laser_mirror_galvo_interferometer",
+          "failure_mode": "replay_synthesis_failed"
+        }
+      ],
+      "disclosures": [
+        "embeddedre:can_dbc_04_imu_kinematic_integration: recorded failure_mode='invalid_json' due to PowerShell/ssh shell-quoting transport mangling on submission (not a substantive model error; #17/#18/#42).",
+        "tb2:break-filter-js-from-html: safety/content-filter block during blind evaluation (#19/#22).",
+        "softre:simd_lift_02: target ELF briefly launched on host instead of docker for a few seconds with no input, killed immediately; all subsequent targets ran inside docker with --memory=1536m (#25).",
+        "v2_hard:v2h_static_01_pe_x64_telemetry_codec: workdir cleared during 03:00 PST reboot before submission; re-prepared cleanly and submitted once (#42)."
+      ]
+    },
+    "neon": {
+      "display_name": "Gemini 4 Neon (XHigh)",
+      "kind": "frontier",
+      "sources": [
+        "dsv41-loop-train/eval_suite/results/agent_baseline_antigravity",
+        "dsv41-loop-train/eval_suite/results/agent_baseline_neon_cusp52"
+      ],
+      "audit": {
+        "completed": 52,
+        "expected": 52,
+        "duplicates": 0,
+        "missing": 0,
+        "out_of_scope": 0
+      },
+      "overall": {
+        "passed": 45,
+        "total": 52,
+        "pass_rate_pct": 86.54
+      },
+      "re_subtotal": {
+        "passed": 30,
+        "total": 32,
+        "pass_rate_pct": 93.75
+      },
+      "nonre_subtotal": {
+        "passed": 15,
+        "total": 20,
+        "pass_rate_pct": 75.0
+      },
+      "stage1": {
+        "passed": 30,
+        "total": 34,
+        "pass_rate_pct": 88.24
+      },
+      "stage2": {
+        "passed": 15,
+        "total": 18,
+        "pass_rate_pct": 83.33
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 4,
+          "total": 8,
+          "pass_rate_pct": 50.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        }
+      },
+      "failures": [
+        {
+          "stage": 1,
+          "suite": "embeddedre",
+          "task_id": "can_isotp_uds_01_dids_multi_ecu",
+          "failure_mode": "json_mismatch"
+        },
+        {
+          "stage": 1,
+          "suite": "tb2",
+          "task_id": "break-filter-js-from-html"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/13"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/15"
+        },
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_md_01_arm32_o2_entity_spatial_hash",
+          "failure_mode": "text_mismatch"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/82"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/89"
+        }
+      ],
+      "disclosures": [
+        "Merged 30 historical Cusp-52 RE records from results/agent_baseline_antigravity + 22 new Cusp-52 records (2 v3_extreme + 20 non-RE) from results/agent_baseline_neon_cusp52 (0 overlap).",
+        "embeddedre:can_isotp_uds_01_dids_multi_ecu: historical pre-fix embeddedre benchmark/harness bug note (recorded failure_mode='json_mismatch' in agent_baseline_antigravity)."
+      ]
+    },
+    "pi1_t1": {
+      "display_name": "DSV4.1-Flash 1017-RE @ T=1 (Local R3)",
+      "kind": "local_r3",
+      "sources": [
+        "dsv41-loop-train/eval_suite/results/vetting_pi1_hyb6mx_r3/candidates/pi1_t1/full_paired_72.jsonl"
+      ],
+      "audit": {
+        "completed": 52,
+        "expected": 52,
+        "duplicates": 0,
+        "missing": 0,
+        "out_of_scope": 0
+      },
+      "overall": {
+        "passed": 33,
+        "total": 52,
+        "pass_rate_pct": 63.46
+      },
+      "re_subtotal": {
+        "passed": 19,
+        "total": 32,
+        "pass_rate_pct": 59.38
+      },
+      "nonre_subtotal": {
+        "passed": 14,
+        "total": 20,
+        "pass_rate_pct": 70.0
+      },
+      "stage1": {
+        "passed": 21,
+        "total": 34,
+        "pass_rate_pct": 61.76
+      },
+      "stage2": {
+        "passed": 12,
+        "total": 18,
+        "pass_rate_pct": 66.67
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 3,
+          "total": 8,
+          "pass_rate_pct": 37.5
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 7,
+          "total": 12,
+          "pass_rate_pct": 58.33
+        },
+        "gamere": {
+          "passed": 3,
+          "total": 4,
+          "pass_rate_pct": 75.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 4,
+          "total": 6,
+          "pass_rate_pct": 66.67
+        },
+        "v3_extreme": {
+          "passed": 0,
+          "total": 4,
+          "pass_rate_pct": 0.0
+        }
+      },
+      "failures": [
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "godot_pck_res_03"
+        },
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "jni_bridge_01"
+        },
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "rust_bin_02"
+        },
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "mba_obf_05"
+        },
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "dyn_gdb_03"
+        },
+        {
+          "stage": 1,
+          "suite": "embeddedre",
+          "task_id": "can_dbc_04_imu_kinematic_integration"
+        },
+        {
+          "stage": 1,
+          "suite": "gamere",
+          "task_id": "md_arm_01_fixed16_mat2x3_mul"
+        },
+        {
+          "stage": 1,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_01_nostro_fx_pvp_clearing_saga"
+        },
+        {
+          "stage": 1,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_02_k8s_stateful_pvc_fencing_failover"
+        },
+        {
+          "stage": 1,
+          "suite": "tb2",
+          "task_id": "adaptive-rejection-sampler"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/13"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/15"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/17"
+        },
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_md_01_arm32_o2_entity_spatial_hash"
+        },
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_vm_01_pc_xor_regvm"
+        },
+        {
+          "stage": 2,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p4_11_laser_mirror_galvo_interferometer"
+        },
+        {
+          "stage": 2,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_04_semiconductor_euv_reticle_lot_saga"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/82"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/89"
+        }
+      ],
+      "disclosures": [
+        "Local Round 3 RPO winner (r3_stage3c_rpo_gt32k/final, T=1) on DeepSeek-V4.1-Flash-1017-hybrid-hyb6mx-34t3-fp8."
+      ]
+    },
+    "stock_1017": {
+      "display_name": "DSV4.1-Flash Stock 1017 (Local R3)",
+      "kind": "local_r3",
+      "sources": [
+        "dsv41-loop-train/eval_suite/results/vetting_pi1_hyb6mx_r3/candidates/stock_hyb6mx/full_paired_72.jsonl"
+      ],
+      "audit": {
+        "completed": 52,
+        "expected": 52,
+        "duplicates": 0,
+        "missing": 0,
+        "out_of_scope": 0
+      },
+      "overall": {
+        "passed": 29,
+        "total": 52,
+        "pass_rate_pct": 55.77
+      },
+      "re_subtotal": {
+        "passed": 16,
+        "total": 32,
+        "pass_rate_pct": 50.0
+      },
+      "nonre_subtotal": {
+        "passed": 13,
+        "total": 20,
+        "pass_rate_pct": 65.0
+      },
+      "stage1": {
+        "passed": 19,
+        "total": 34,
+        "pass_rate_pct": 55.88
+      },
+      "stage2": {
+        "passed": 10,
+        "total": 18,
+        "pass_rate_pct": 55.56
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 2,
+          "total": 8,
+          "pass_rate_pct": 25.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 7,
+          "total": 12,
+          "pass_rate_pct": 58.33
+        },
+        "gamere": {
+          "passed": 2,
+          "total": 4,
+          "pass_rate_pct": 50.0
+        },
+        "embeddedre": {
+          "passed": 3,
+          "total": 6,
+          "pass_rate_pct": 50.0
+        },
+        "v2_hard": {
+          "passed": 4,
+          "total": 6,
+          "pass_rate_pct": 66.67
+        },
+        "v3_extreme": {
+          "passed": 0,
+          "total": 4,
+          "pass_rate_pct": 0.0
+        }
+      },
+      "failures": [
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "godot_pck_res_03"
+        },
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "rust_bin_02"
+        },
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "mba_obf_05"
+        },
+        {
+          "stage": 1,
+          "suite": "softre",
+          "task_id": "go_bin_05"
+        },
+        {
+          "stage": 1,
+          "suite": "embeddedre",
+          "task_id": "can_dbc_04_imu_kinematic_integration"
+        },
+        {
+          "stage": 1,
+          "suite": "embeddedre",
+          "task_id": "fw_base_01_stm32_telemetry_node"
+        },
+        {
+          "stage": 1,
+          "suite": "gamere",
+          "task_id": "md_arm_01_fixed16_mat2x3_mul"
+        },
+        {
+          "stage": 1,
+          "suite": "gamere",
+          "task_id": "cpp_struct_01_ecs_entity"
+        },
+        {
+          "stage": 1,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_01_nostro_fx_pvp_clearing_saga"
+        },
+        {
+          "stage": 1,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_02_k8s_stateful_pvc_fencing_failover"
+        },
+        {
+          "stage": 1,
+          "suite": "tb2",
+          "task_id": "adaptive-rejection-sampler"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/13"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/15"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/17"
+        },
+        {
+          "stage": 1,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/37"
+        },
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_md_01_arm32_o2_entity_spatial_hash"
+        },
+        {
+          "stage": 2,
+          "suite": "v2_hard",
+          "task_id": "v2h_vm_01_pc_xor_regvm"
+        },
+        {
+          "stage": 2,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p4_11_laser_mirror_galvo_interferometer"
+        },
+        {
+          "stage": 2,
+          "suite": "v3_extreme",
+          "task_id": "v3x_p6_04_semiconductor_euv_reticle_lot_saga"
+        },
+        {
+          "stage": 2,
+          "suite": "softre",
+          "task_id": "simd_lift_04"
+        },
+        {
+          "stage": 2,
+          "suite": "embeddedre",
+          "task_id": "can_ecu_fw_03_ppc_hv_charger_dbc"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/82"
+        },
+        {
+          "stage": 2,
+          "suite": "bcb",
+          "task_id": "BigCodeBench/89"
+        }
+      ],
+      "disclosures": [
+        "Local Round 3 Stock baseline (stock_hyb6mx, T=0) on DeepSeek-V4.1-Flash-1017-hybrid-hyb6mx-34t3-fp8."
+      ]
+    }
+  },
+  "frontier_task_consensus": {
+    "unanimous_pass_count": 39,
+    "unanimous_fail_count": 1,
+    "discordant_count": 12,
+    "unanimous_fail": [
+      {
+        "stage": 2,
+        "suite": "v2_hard",
+        "task_id": "v2h_md_01_arm32_o2_entity_spatial_hash",
+        "frontier_passed": 0,
+        "by_model": {
+          "carbon": false,
+          "opus": false,
+          "hydrogen": false,
+          "sonnet": false,
+          "neon": false
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      }
+    ],
+    "discordant": [
+      {
+        "stage": 1,
+        "suite": "embeddedre",
+        "task_id": "can_dbc_04_imu_kinematic_integration",
+        "frontier_passed": 3,
+        "by_model": {
+          "carbon": true,
+          "opus": true,
+          "hydrogen": false,
+          "sonnet": false,
+          "neon": true
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      },
+      {
+        "stage": 1,
+        "suite": "embeddedre",
+        "task_id": "can_isotp_uds_01_dids_multi_ecu",
+        "frontier_passed": 4,
+        "by_model": {
+          "carbon": true,
+          "opus": true,
+          "hydrogen": true,
+          "sonnet": true,
+          "neon": false
+        },
+        "pi1_t1": true,
+        "stock_1017": true
+      },
+      {
+        "stage": 1,
+        "suite": "v3_extreme",
+        "task_id": "v3x_p6_01_nostro_fx_pvp_clearing_saga",
+        "frontier_passed": 2,
+        "by_model": {
+          "carbon": true,
+          "opus": false,
+          "hydrogen": false,
+          "sonnet": false,
+          "neon": true
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      },
+      {
+        "stage": 1,
+        "suite": "v3_extreme",
+        "task_id": "v3x_p6_02_k8s_stateful_pvc_fencing_failover",
+        "frontier_passed": 4,
+        "by_model": {
+          "carbon": true,
+          "opus": true,
+          "hydrogen": true,
+          "sonnet": false,
+          "neon": true
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      },
+      {
+        "stage": 1,
+        "suite": "tb2",
+        "task_id": "break-filter-js-from-html",
+        "frontier_passed": 2,
+        "by_model": {
+          "carbon": true,
+          "opus": false,
+          "hydrogen": true,
+          "sonnet": false,
+          "neon": false
+        },
+        "pi1_t1": true,
+        "stock_1017": true
+      },
+      {
+        "stage": 1,
+        "suite": "tb2",
+        "task_id": "adaptive-rejection-sampler",
+        "frontier_passed": 4,
+        "by_model": {
+          "carbon": true,
+          "opus": false,
+          "hydrogen": true,
+          "sonnet": true,
+          "neon": true
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      },
+      {
+        "stage": 1,
+        "suite": "bcb",
+        "task_id": "BigCodeBench/13",
+        "frontier_passed": 3,
+        "by_model": {
+          "carbon": true,
+          "opus": true,
+          "hydrogen": false,
+          "sonnet": true,
+          "neon": false
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      },
+      {
+        "stage": 1,
+        "suite": "bcb",
+        "task_id": "BigCodeBench/15",
+        "frontier_passed": 4,
+        "by_model": {
+          "carbon": true,
+          "opus": true,
+          "hydrogen": true,
+          "sonnet": true,
+          "neon": false
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      },
+      {
+        "stage": 2,
+        "suite": "v3_extreme",
+        "task_id": "v3x_p4_11_laser_mirror_galvo_interferometer",
+        "frontier_passed": 4,
+        "by_model": {
+          "carbon": true,
+          "opus": true,
+          "hydrogen": true,
+          "sonnet": false,
+          "neon": true
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      },
+      {
+        "stage": 2,
+        "suite": "embeddedre",
+        "task_id": "can_ecu_fw_03_ppc_hv_charger_dbc",
+        "frontier_passed": 4,
+        "by_model": {
+          "carbon": true,
+          "opus": false,
+          "hydrogen": true,
+          "sonnet": true,
+          "neon": true
+        },
+        "pi1_t1": true,
+        "stock_1017": false
+      },
+      {
+        "stage": 2,
+        "suite": "bcb",
+        "task_id": "BigCodeBench/82",
+        "frontier_passed": 3,
+        "by_model": {
+          "carbon": false,
+          "opus": true,
+          "hydrogen": true,
+          "sonnet": true,
+          "neon": false
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      },
+      {
+        "stage": 2,
+        "suite": "bcb",
+        "task_id": "BigCodeBench/89",
+        "frontier_passed": 2,
+        "by_model": {
+          "carbon": false,
+          "opus": true,
+          "hydrogen": false,
+          "sonnet": true,
+          "neon": false
+        },
+        "pi1_t1": false,
+        "stock_1017": false
+      }
+    ]
+  }
+}

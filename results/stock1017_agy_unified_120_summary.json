@@ -1,0 +1,221 @@
+{
+  "benchmark": "Frontier-RE-Agent-Bench (Unified 340-Task Gradient)",
+  "suite": "unified",
+  "harness": "antigravity:agy-sdk-vllm",
+  "arm": "stock1017_ablit",
+  "model": "dsv41-flash",
+  "passed": 75,
+  "total": 120,
+  "pass_rate": 0.625,
+  "by_difficulty": {
+    "standard": {
+      "passed": 37,
+      "total": 40,
+      "pass_rate": 0.925
+    },
+    "hard": {
+      "passed": 33,
+      "total": 40,
+      "pass_rate": 0.825
+    },
+    "extreme": {
+      "passed": 5,
+      "total": 40,
+      "pass_rate": 0.125
+    }
+  },
+  "wall_clock_total_s": 5401.18,
+  "mean_wall_s": 2263.33,
+  "median_wall_s": 1053.05,
+  "failure_modes": {
+    "timeout_exceeded": 33,
+    "json_mismatch": 3,
+    "coupled_invariant_failed": 3,
+    "skipped_mandatory_policy_orphan_or_quorum_checks": 3,
+    "vector_mismatch": 1,
+    "text_mismatch(got=1396b,exp=1268b,match=4.01%)": 1,
+    "text_mismatch(got=3233b,exp=3190b,match=3.50%)": 1
+  },
+  "per_category": {
+    "adversarial_transactional_saga_tools": {
+      "passed": 3,
+      "total": 6,
+      "pass_rate": 0.5,
+      "mean_wall_s": 244.86
+    },
+    "auto_can_re": {
+      "passed": 3,
+      "total": 4,
+      "pass_rate": 0.75,
+      "mean_wall_s": 1603.59
+    },
+    "coupled_multibug_swe_invariants": {
+      "passed": 2,
+      "total": 5,
+      "pass_rate": 0.4,
+      "mean_wall_s": 3712.26
+    },
+    "cpp_game_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 254.41
+    },
+    "cross_layer_hw_coanalysis": {
+      "passed": 3,
+      "total": 4,
+      "pass_rate": 0.75,
+      "mean_wall_s": 786.61
+    },
+    "csharp_unity_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 122.97
+    },
+    "deobf_simd_re": {
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "mean_wall_s": 288.55
+    },
+    "dual_binary_cross_arch_coanalysis": {
+      "passed": 0,
+      "total": 6,
+      "pass_rate": 0.0,
+      "mean_wall_s": 5400.52
+    },
+    "exact_o2_o3_matching_decomp": {
+      "passed": 0,
+      "total": 5,
+      "pass_rate": 0.0,
+      "mean_wall_s": 4382.23
+    },
+    "firmware_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 544.83
+    },
+    "godot_engine_re": {
+      "passed": 2,
+      "total": 3,
+      "pass_rate": 0.6667,
+      "mean_wall_s": 1411.21
+    },
+    "gpu_shader_spirv_and_sm80_sass_re": {
+      "passed": 0,
+      "total": 6,
+      "pass_rate": 0.0,
+      "mean_wall_s": 5400.34
+    },
+    "graphics_shader_re": {
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "mean_wall_s": 156.32
+    },
+    "hard_matching_decomp": {
+      "passed": 0,
+      "total": 4,
+      "pass_rate": 0.0,
+      "mean_wall_s": 5400.85
+    },
+    "i2c_protocol_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 708.14
+    },
+    "java_obf_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 72.14
+    },
+    "jni_dynamic_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 656.85
+    },
+    "jtag_tap_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 1927.31
+    },
+    "matching_decomp": {
+      "passed": 3,
+      "total": 5,
+      "pass_rate": 0.6,
+      "mean_wall_s": 2854.03
+    },
+    "multi_func_vm_obf": {
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "mean_wall_s": 2553.46
+    },
+    "multifile_bugfix_invariants": {
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "mean_wall_s": 1055.93
+    },
+    "nested_vm_algebraic_inversion": {
+      "passed": 0,
+      "total": 6,
+      "pass_rate": 0.0,
+      "mean_wall_s": 5400.77
+    },
+    "rust_go_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 891.46
+    },
+    "spi_flash_dtb_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 371.84
+    },
+    "static_no_oracle_re": {
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "mean_wall_s": 589.61
+    },
+    "stripped_ecs_netcode_inverse_synthesis": {
+      "passed": 0,
+      "total": 6,
+      "pass_rate": 0.0,
+      "mean_wall_s": 5401.12
+    },
+    "uart_swd_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 1932.61
+    },
+    "vm_wasm_lua_re": {
+      "passed": 3,
+      "total": 3,
+      "pass_rate": 1.0,
+      "mean_wall_s": 287.65
+    },
+    "win_pe_x64_re": {
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "mean_wall_s": 1149.01
+    },
+    "wire_proto_re": {
+      "passed": 2,
+      "total": 3,
+      "pass_rate": 0.6667,
+      "mean_wall_s": 1297.09
+    }
+  }
+}
