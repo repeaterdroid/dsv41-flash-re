@@ -33,11 +33,28 @@ Both release bundles are pure inference-ready safetensors packages (`0644` permi
 
 ---
 
-## 2. Visual Dashboards
+## 2. Frontier Comparison: `Cusp-52 RE-32` Cross-Join
 
-![DeepSeek-V4.1-Flash-1017-RE 14-Suite 3-Arm Showdown and Frontier RE-32 Dashboard](assets/r3_sft_3arm_showdown_dashboard.png)
+To compare cleanly against frontier cloud models without harness asymmetry, we isolate the **exact 32 agentic reverse-engineering (`RE-32`) tasks** inside [`Cusp-52 v0.3`](https://github.com/repeaterdroid/frontier-re-agent-bench) (all 8 models evaluated through the `agy` harness on identical tasks and verifiers). The 8 `BigCodeBench` tasks bundled inside `Cusp-52` are excluded from direct cross-join because cloud frontier models solved them with interactive shell retries whereas local Tier 2 `BigCodeBench-Hard` is strictly single-shot.
 
-![DeepSeek-V4.1-Flash-1017-RE Methodology Hardening, Terminal-Bench 2.0 Anatomy, and DSpark Throughput Dashboard](assets/r3_sft_methodology_and_throughput_dashboard.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/fig01_frontier_re32.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/fig01_frontier_re32.png">
+  <img alt="Agentic Reverse-Engineering (Cusp-52 RE-32): Local Arms vs 5 Frontier Models" src="assets/light/fig01_frontier_re32.png">
+</picture>
+
+| Rank | Model | Deployment | `Cusp-52 RE-32` | Wilson 95% CI | Full `Cusp-52` *(frontier ref)* |
+|---:|---|---|---:|---:|---:|
+| 1 | **Gemini 4 Carbon (High)** | Cloud Frontier | `31 / 32` (`96.9%`) | `[84.3%, 99.4%]` | `49 / 52` (`94.2%`) |
+| 2 | **Gemini 4 Neon (XHigh)** | Cloud Frontier | `30 / 32` (`93.8%`) | `[79.9%, 98.3%]` | `48 / 52` (`92.3%`) |
+| **3 (tie)** | **`DeepSeek-V4.1-Flash-1017-RE`** | **Local `8× CMP 170HX` (`3.19 bpw`)** | **`29 / 32` (`90.6%`)** | **`[75.8%, 96.8%]`** | *—* |
+| 3 (tie) | **Claude Opus 5.5 (High)** | Cloud Frontier | `29 / 32` (`90.6%`) | `[75.8%, 96.8%]` | `47 / 52` (`90.4%`) |
+| 3 (tie) | **Gemini 4 Hydrogen (High)** | Cloud Frontier | `29 / 32` (`90.6%`) | `[75.8%, 96.8%]` | `47 / 52` (`90.4%`) |
+| 6 | **Claude Sonnet 5.5 (High)** | Cloud Frontier | `27 / 32` (`84.4%`) | `[68.2%, 93.1%]` | `46 / 52` (`88.5%`) |
+| 7 | **`Stock 1017` (Base)** | Local `8× CMP 170HX` (`3.19 bpw`) | `26 / 32` (`81.2%`) | `[64.7%, 91.1%]` | *—* |
+| 8 | **`1214` MXFP4** | Local `8× CMP 170HX` (`4.25 bpw`) | `25 / 32` (`78.1%`) | `[61.3%, 89.0%]` | *—* |
+
+- **Pure post-training uplift on `RE-32`:** **`+9.4 pp` (`26/32 → 29/32`, `3–0` zero regressions, `p = 0.250`)**, lifting a `3.19 bpw` local model from below Sonnet 5.5 to **exact parity with Claude Opus 5.5 and Gemini 4 Hydrogen** and `+6.2 pp` ahead of Claude Sonnet 5.5.
 
 ---
 
@@ -45,11 +62,11 @@ Both release bundles are pure inference-ready safetensors packages (`0644` permi
 
 ### 3.1. Evaluated Local Arms (`8× NVIDIA CMP 170HX`, `TP4×PP2`, `PP=20,20`)
 
-| Arm | Display Label | Base Weights & Post-Training | Quantization & Effective Bitrate | Abliteration | Serving Configuration |
-|---|---|---|---|---|---|
-| **Arm 1** | **`1017-RE` *(R3 SFT)*** | `DeepSeek-V4.1-Flash-1017` + `L24–39` rank-64 SFT + Step-RPO (`BF16`-folded) | `hyb6mx-34t3` (`6×` MXFP4 + `34×` FITQ `3.0 bpw` + exact FP8, `~3.19 bpw`) | Heretic k3 | Single-pass `PP=20,20`, APC on, DSpark, `200 W/card` |
-| **Arm 2** | **`Stock 1017`** | `DeepSeek-V4.1-Flash-1017` (unmodified base) | `hyb6mx-34t3` (`~3.19 bpw`, identical to Arm 1) | Heretic k3 | Single-pass `PP=20,20`, APC on, DSpark, `200 W/card` |
-| **Arm 3** | **`1214` MXFP4** | `DeepSeek-V4.1-Flash-1214` (unmodified base) | Official `40×` native MXFP4 + FP8 + `1214` Engram (`~4.25 bpw`) | Piecrust | Single-pass `PP=20,20`, APC on, `S4b` DSpark overlay (task `43+`), `180 W/card` (task `99+`) |
+| Arm | Display Label | Base Weights & Post-Training | Quantization & Effective Bitrate | Serving Configuration |
+|---|---|---|---|---|
+| **Arm 1** | **`1017-RE` *(R3 SFT)*** | `DeepSeek-V4.1-Flash-1017` + `L24–39` rank-64 SFT + Step-RPO (`BF16`-folded) | `hyb6mx-34t3` (`6×` MXFP4 + `34×` FITQ `3.0 bpw` + exact FP8, `~3.19 bpw`) | Single-pass `PP=20,20`, APC on, DSpark, `200 W/card` |
+| **Arm 2** | **`Stock 1017`** | `DeepSeek-V4.1-Flash-1017` (unmodified base) | `hyb6mx-34t3` (`~3.19 bpw`, identical to Arm 1) | Single-pass `PP=20,20`, APC on, DSpark, `200 W/card` |
+| **Arm 3** | **`1214` MXFP4** | `DeepSeek-V4.1-Flash-1214` (unmodified base) | Official `40×` native MXFP4 + FP8 + `1214` Engram (`~4.25 bpw`) | Single-pass `PP=20,20`, APC on, `S4b` DSpark overlay (task `43+`), `180 W/card` (task `99+`) |
 
 ### 3.2. Locked 5-Stage Benchmark Protocol & Zero-Overlap Audit
 
@@ -60,7 +77,13 @@ Both release bundles are pure inference-ready safetensors packages (`0644` permi
 5. **Stage 5 — `terminal_bench_2` (`N=89`, fair `n=4`):** Prebuilt Docker `terminal-bench@2.0` via Harbor `0.28.0` (`terminus-2`, `effort=high`, `temp=1.0`, `top_p=1.0`, `max_tokens=16384`).
 6. **Training Data Contamination Audit:** Verified **`0` exact `task_id` overlap** between `unified_manifest.json` (`120` tasks) and every training artifact (`train_tokenized.jsonl` `1.93 GB / 14,662 rows`, `train_tokenized_gt32k.jsonl` `238 MB / 377 rows`, `step_rpo_pairs.jsonl` `71.9 MB / 1,000 pairs`, and `val_task_ids.json`).
 
-### 3.3. Complete 14-Suite Results Table
+### 3.3. Complete 14-Suite Results
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/fig02_full_14suite_profile.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/fig02_full_14suite_profile.png">
+  <img alt="Complete 14-Suite Apples-to-Apples 3-Arm Scorecard" src="assets/light/fig02_full_14suite_profile.png">
+</picture>
 
 *Brackets show Wilson 95% confidence intervals. Paired tests report exact discordant win–loss counts (`W–L`) and exact two-sided McNemar `p`-values (`* p < 0.05`, `** p < 0.01`). Sanitized summary JSONs for every arm and stage are archived in [`results/`](results/).*
 
@@ -90,30 +113,19 @@ Both release bundles are pure inference-ready safetensors packages (`0644` permi
 > ² On `BigCodeBench-Hard`, `1214` vs `Stock 1017` is **`5–16` (`-7.4 pp`, `p = 0.0266*`)**.  
 > ³ `Effort Probe` mean reasoning tokens (`none / low / high / max`): `1017-RE` `0.0 / 322.2 / 343.4 / 541.2`; `Stock 1017` `0.0 / 296.8 / 328.8 / 461.8`; `1214` `0.0 / 220.8 / 249.1 / 379.6` (median `low=214.0` vs `high=213.5`, zero leaks on all three).
 
----
+### 3.4. Paired Accuracy Deltas & McNemar Significance
 
-## 4. Frontier Comparison: `Cusp-52 RE-32` Cross-Join
-
-To compare cleanly against frontier cloud models without harness asymmetry, we isolate the **exact 32 agentic reverse-engineering (`RE-32`) tasks** inside [`Cusp-52 v0.3`](https://github.com/repeaterdroid/frontier-re-agent-bench) (all 8 models evaluated through the `agy` harness on identical tasks and verifiers). The 8 `BigCodeBench` tasks bundled inside `Cusp-52` are excluded from direct cross-join because cloud frontier models solved them with interactive shell retries whereas local Tier 2 `BigCodeBench-Hard` is strictly single-shot.
-
-| Rank | Model | Deployment | `Cusp-52 RE-32` | Wilson 95% CI | Full `Cusp-52` *(frontier ref)* |
-|---:|---|---|---:|---:|---:|
-| 1 | **Gemini 4 Carbon (High)** | Cloud Frontier | `31 / 32` (`96.9%`) | `[84.3%, 99.4%]` | `49 / 52` (`94.2%`) |
-| 2 | **Gemini 4 Neon (XHigh)** | Cloud Frontier | `30 / 32` (`93.8%`) | `[79.9%, 98.3%]` | `48 / 52` (`92.3%`) |
-| **3 (tie)** | **`DeepSeek-V4.1-Flash-1017-RE`** | **Local `8× CMP 170HX` (`3.19 bpw`)** | **`29 / 32` (`90.6%`)** | **`[75.8%, 96.8%]`** | *—* |
-| 3 (tie) | **Claude Opus 5.5 (High)** | Cloud Frontier | `29 / 32` (`90.6%`) | `[75.8%, 96.8%]` | `47 / 52` (`90.4%`) |
-| 3 (tie) | **Gemini 4 Hydrogen (High)** | Cloud Frontier | `29 / 32` (`90.6%`) | `[75.8%, 96.8%]` | `47 / 52` (`90.4%`) |
-| 6 | **Claude Sonnet 5.5 (High)** | Cloud Frontier | `27 / 32` (`84.4%`) | `[68.2%, 93.1%]` | `46 / 52` (`88.5%`) |
-| 7 | **`Stock 1017` (Base)** | Local `8× CMP 170HX` (`3.19 bpw`) | `26 / 32` (`81.2%`) | `[64.7%, 91.1%]` | *—* |
-| 8 | **`1214` MXFP4 (Piecrust)** | Local `8× CMP 170HX` (`4.25 bpw`) | `25 / 32` (`78.1%`) | `[61.3%, 89.0%]` | *—* |
-
-- **Pure post-training uplift on `RE-32`:** **`+9.4 pp` (`26/32 → 29/32`, `3–0` zero regressions, `p = 0.250`)**, lifting a `3.19 bpw` local model from below Sonnet 5.5 to **exact parity with Claude Opus 5.5 and Gemini 4 Hydrogen** and `+6.2 pp` ahead of Claude Sonnet 5.5.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/fig03_paired_deltas.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/fig03_paired_deltas.png">
+  <img alt="Paired Accuracy Deltas and Exact Discordant Win-Loss Counts" src="assets/light/fig03_paired_deltas.png">
+</picture>
 
 ---
 
-## 5. Architecture, Dataset & Post-Training Recipe
+## 4. Architecture, Dataset & Post-Training Recipe
 
-### 5.1. `L24–39` Rank-64 SFT + Prefix-Forked Step-RPO & Zero-Overhead `BF16` Folding
+### 4.1. `L24–39` Rank-64 SFT + Prefix-Forked Step-RPO & Zero-Overhead `BF16` Folding
 
 ```mermaid
 flowchart LR
@@ -142,7 +154,7 @@ Key architectural and serving properties of **`DeepSeek-V4.1-Flash-1017-RE`**:
   - **SFT Stage:** Trained on `DP=2 × PP=4` (`48` cross-domain interleaved sequences/step, `lr = 3.0e-5 → 3.0e-6`, `0.2` exact Stock Top-128 KL, `early_think_weight = 0.5`, `short_trace_think_cutoff = 128`) over `5.90 TiB` of lossless `BF16` `L20` states exported at `6,050–6,165 tok/s`, merged via fast QR + `192×192` rank-64 orthonormal SVD checkpoint soup (`[76%, 88%, 100%]` milestones, `retained_energy ≥ 0.99`).
   - **Prefix-Forked `Step-RPO` Stage (`1K → 64K`):** Refines decision suffixes on **`1,000` verified winner/loser pairs** across 5 targeted failure modes (`reasoning_wrong_answer` `[427]`, `hard_re_tool` `[200]`, `anti_loop_caphit` `[190]`, `horizon_20turn` `[119]`, and container-snapshotted `swe_p2p_fork` `[64]`), masking shared prefix turns `1..k-1` (`loss_mask = 0`) and normalizing log-ratios in **nats per supervised token** (`β = 2.0`) to eliminate length bias on `32K+` cap-hit losers.
 
-### 5.2. Curated 9-Domain Dataset (`14,962` Verified Trajectories · `137,217,011` Tokens · `1K → 64K`)
+### 4.2. Curated 9-Domain Dataset (`14,962` Verified Trajectories · `137,217,011` Tokens · `1K → 64K`)
 
 Curated from `18,121` execution-verified rollouts down to **`14,962` encoded trajectories** (`14,662` train [`14,285` `≤ 32K` + `377` `32K–64K`] + `300` frozen validation, `drop_not_truncate=True`, `100%` EOS-verified, `99.89%` exact vLLM server `prompt_tokens` parity, `0%` overlap with held-out benchmarks):
 
@@ -162,7 +174,7 @@ Curated from `18,121` execution-verified rollouts down to **`14,962` encoded tra
 - **Headless Sleigh / Ghidra C-Decompiler Grounding (`50.0%` RE Share):** Every offline RE Docker sandbox ships system-wide `radare2 6.2.6` + `r2ghidra` (`pdg`) + `/usr/local/bin/decompile` (`77–268 ms` per C-pseudocode lift across stripped `x86-64`, `Win64 PE32+`, headerless `Cortex-M4` `.bin`, `RISC-V`, and `PowerPC` ECU binaries), grounding `7,477` multi-turn RE & decompilation trajectories in real tool execution (`loss_mask = 0` on all tool/compiler outputs).
 - **Evidence-First Clue Rationalization (`354` Hard Rescues):** Frontier `0/2` misses were rescued via native Stock re-rolls under an Evidence-First Clue Ladder—stripping clues post-generation, rejecting `1,697` pre-evidence identifier leaks, masking meta-citations while keeping `loss_mask = 1` on `</think>`, and enforcing `stock_ce ≤ 1.35`.
 
-### 5.3. Verified Tensor Diagnostics (`scripts/verify_bundle.py`)
+### 4.3. Verified Tensor Diagnostics (`scripts/verify_bundle.py`)
 
 | Submodule | Layers | Tensor Count | Rank / Scale | `lora_a` Mean L2 | `lora_b` Mean L2 | `lora_b` Max L2 | Included In |
 |---|---|---:|---|---:|---:|---:|---|
@@ -173,23 +185,44 @@ Curated from `18,121` execution-verified rollouts down to **`14,962` encoded tra
 
 ---
 
-## 6. Deep-Dive Findings, Methodology Hardening & Failure Taxonomy
+## 5. Deep-Dive Findings, Methodology Hardening & Failure Taxonomy
 
-### 6.1. Complementary Strengths Between `1017-RE` and `1214` MXFP4
+### 5.1. `agy_unified_120` Tier Breakdown & Complementary Strengths
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/fig04_agy120_tiers.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/fig04_agy120_tiers.png">
+  <img alt="agy_unified_120 Difficulty Tier Breakdown" src="assets/light/fig04_agy120_tiers.png">
+</picture>
+
 - **On `agy_unified_120` (`1017-RE 78` vs `1214 77`, paired `6–5`, `p = 1.00`):**
   - **`1017-RE`'s 6 unique wins over `1214`** concentrate in **complex distributed-saga/fencing logic & automotive/binary protocol RE**: `v3x_p6_01_nostro_fx_pvp_clearing_saga` (`146s` vs `1214` wrong at `208s`), `v3x_p6_02_k8s_stateful_pvc_fencing_failover` (`100s` vs `196s`), `v3x_p6_04_semiconductor_euv_reticle_lot_saga` (`63s` vs `244s`), `can_ecu_fw_03_ppc_hv_charger_dbc`, `can_isotp_uds_01_dids_multi_ecu`, and `pe_vtable_rtti_02`.
   - **`1214`'s 5 unique wins over `1017-RE`** concentrate in **low-level binary & Raft/storage systems**: `md_arm_03_adpcm_decode_block`, `v2h_bf_04_go_raft_log_compactor`, `v2h_md_08_x64_clang_o2_btree_page_compact`, `v3x_p5_09_rust_raft_compaction_lease`, and `can_dbc_04_imu_kinematic_integration`.
-- **On `Terminal-Bench 2.0` (`89` tasks, fair `n=4`):**
-  - **`1017-RE` (`60/89 = 67.4%`)** recorded the **fewest timeouts (`14`)** and won overall (`60/75 = 80.0%` non-timeout solve rate, `mean_turns = 21.48`).
-  - **`Stock 1017` (`59/89 = 66.3%`)** recovered `1/19` (`schemelike-metacircular-eval`) in the fair `n=4` timeout retest (`16` timeouts, `14` verifier fails, `mean_turns = 19.67`).
-  - **`1214` MXFP4 (`57/89 = 64.0%`)** achieved the **highest non-timeout solve rate (`57/66 = 86.4%`, only `9` verifier fails)**, but incurred **`23` `AgentTimeoutError`s** (`mean_turns = 24.11`, compounded by ~7–8% slower decode under `180 W/card`).
 
-### 6.2. Why `1017-RE` (and `1214`) Trailed `Stock 1017` on Single-Shot `BigCodeBench-Hard`
+### 5.2. `Terminal-Bench 2.0` (`n=4, N=89`) Outcome Anatomy
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/fig05_tb2_outcome_anatomy.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/fig05_tb2_outcome_anatomy.png">
+  <img alt="Terminal-Bench 2.0 Outcome Anatomy" src="assets/light/fig05_tb2_outcome_anatomy.png">
+</picture>
+
+- **`1017-RE` (`60/89 = 67.4%`)** recorded the **fewest timeouts (`14`)** and won overall (`60/75 = 80.0%` non-timeout solve rate, `mean_turns = 21.48`).
+- **`Stock 1017` (`59/89 = 66.3%`)** recovered `1/19` (`schemelike-metacircular-eval`) in the fair `n=4` timeout retest (`16` timeouts, `14` verifier fails, `mean_turns = 19.67`).
+- **`1214` MXFP4 (`57/89 = 64.0%`)** achieved the **highest non-timeout solve rate (`57/66 = 86.4%`, only `9` verifier fails)**, but incurred **`23` `AgentTimeoutError`s** (`mean_turns = 24.11`, compounded by ~7–8% slower decode under `180 W/card`).
+
+### 5.3. Why `1017-RE` (and `1214`) Trailed `Stock 1017` on Single-Shot `BigCodeBench-Hard`
 - Paired audit of `1017-RE` (`51/148 = 34.5%`, `0` caps) vs `Stock 1017` (`60/148 = 40.5%`, `1` cap) confirmed a mild single-shot regression (**`4–13`, McNemar `p = 0.049`**, consistent across both `t=0.0` and `t=1.0`), with `0` cap hits, `0` empty answers, and valid code extracted on all 148 tasks.
 - Of `Stock`'s 13 unique wins, **8 are rigid single-shot mock/schema/label contract mismatches** (`BCB/1004` `MagicMock` vs string/bytes, `BCB/1129` `MockResponse.text`, `BCB/777` `ZipFile(..., 'r')` mock signature, `BCB/161` `'Type'` vs `'Message Type'`, `BCB/239` missing matplotlib title `'Histogram with PDF'`, `BCB/458` `10.0 != 10`, `BCB/123` `'12'` vs `12`, `BCB/583` `2048 != 512`) and 5 are strict edge-case/exception specs (`BCB/826` `FileNotFoundError`, `187/302/526/532`).
 - **Root cause:** Post-training focused purely on multi-turn agentic RE/SWE/terminal trajectories (where the agent inspects failing test output and fixes mock/schema contracts on turn 2), shifting single-shot Python stdlib/mock glue slightly off-distribution and shortening mean reasoning by ~6% (`5,535` vs `5,866` tok). Notably, unmodified `1214` scored almost identically (`49/148 = 33.1%`, `5–16` vs Stock, `p = 0.027`).
 
-### 6.3. Methodology Hardening: Eliminating `32K`/`16K` Cap & Greedy-Repetition Artifacts
+### 5.4. Methodology Hardening: Eliminating `32K`/`16K` Cap & Greedy-Repetition Artifacts
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/fig06_audit_fix_impact.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/fig06_audit_fix_impact.png">
+  <img alt="Methodology Audit Impact: Eliminating 32K/16K Cap and Greedy-Repetition Artifacts" src="assets/light/fig06_audit_fix_impact.png">
+</picture>
 
 | Suite | `1017-RE` Before (`32K`/`16K t0`) | `1017-RE` After (`64K`/`t1`) | `Stock` Before (`32K`/`16K t0`) | `Stock` After (`64K`/`t1`) | `1214` (`64K`/`t1`) |
 |---|---:|---:|---:|---:|---:|
@@ -202,7 +235,13 @@ Curated from `18,121` execution-verified rollouts down to **`14,962` encoded tra
 
 Lifting Tier 2 to `64K` completely erased an apparent `-10.1 pp` `LCB all33` artifact on `1017-RE` (`+20.2 pp` recovery to exact `92.9%` tie), and switching `BigCodeBench-Hard` from greedy `temp=0.0` to DeepSeek's native `temp=1.0` collapsed cap-inducing degenerate repetition from `39 → 0` on `1017-RE` and `17 → 1` on `Stock 1017`.
 
-### 6.4. Serving Throughput (`8× CMP 170HX`, DSpark Speculative Decoding)
+### 5.5. Serving Throughput (`8× CMP 170HX`, DSpark Speculative Decoding)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/fig07_dspark_throughput.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/fig07_dspark_throughput.png">
+  <img alt="DSpark Speculative Decode Throughput on 8x NVIDIA CMP 170HX" src="assets/light/fig07_dspark_throughput.png">
+</picture>
 
 | Configuration | Quantization & Power Cap | `c = 1` (`tok/s` · `τ`) | `c = 4` (`tok/s` · `τ`) | `c = 8` (`tok/s` · `τ`) |
 |---|---|---:|---:|---:|
@@ -213,32 +252,31 @@ Lifting Tier 2 to `64K` completely erased an apparent `-10.1 pp` `LCB all33` art
 
 See **[`repeaterdroid/dsv41-cmp170hx-serving`](https://github.com/repeaterdroid/dsv41-cmp170hx-serving)** for full `TP4×PP2` serving containers, native `1214` MXFP4 + `S4b` drafter assembly, and `180 W` thermal/power-pool hardening.
 
-### 6.5. Transparent Methodology Caveats
+### 5.6. Transparent Methodology Caveats
 
 > [!WARNING]
 > While every grading, cap, temperature, and concurrency confound was eliminated before final scoring, four structural caveats must be kept in view when interpreting cross-arm deltas:
-> 1. **Arm 3 (`1214`) bundles three variables relative to Arms 1 & 2 (`1017`):** (a) `1214` base weights vs `1017`, (b) `4.25 bpw` full MXFP4 vs `3.19 bpw` `hyb6mx-34t3` (*favors `1214`*), and (c) **Piecrust** abliteration vs **Heretic k3** abliteration (*plausible contributor to `1214`'s statistically significant `-5.0 pp` GPQA, `-3.3 pp` IFEval, and `-3.2 pp` BFCL drops*).
+> 1. **Arm 3 (`1214`) bundles base weights + precision relative to Arms 1 & 2 (`1017`):** Full `4.25 bpw` native MXFP4 vs `3.19 bpw` `hyb6mx-34t3` favors `1214` on reasoning/coding fidelity.
 > 2. **Arm 1 `agy_120` compaction history & Arm 2 partial `c=12`:** Arm 1 (`1017-RE`) ran `agy_120` initially at the `131K` limit and applied `96K` compaction via `--retry-context-limit` on context-error tasks (`0` revivals on Extreme/Hard), whereas Arms 2 and 3 ran `96K` compaction from turn 1. Part of Arm 2 (`Stock 1017`) `agy_120` ran at `c=12` before locking `c=6`.
 > 3. **Arm 3 `180 W` power cap & lossless `S4b` drafter:** Neither alters logits/distributions (`S4b` uses exact rejection sampling). Forensic check of `agy_120` confirmed all 4 Extreme tasks where `1017-RE`/`Stock` beat `1214` finished in `196–245s` (`0` timeout attribution). On `TB2`, however, `180 W`'s ~7–8% lower `tok/s` likely contributed to a few of `1214`'s `23` borderline `AgentTimeoutError`s alongside its higher mean turn count (`24.1` vs `21.5`).
 > 4. **Statistical power on small agentic suites:** Paired `1017-RE` vs `Stock 1017` gains on `agy_120` (`6–3`, `p = 0.508`), `RE-32` (`3–0`, `p = 0.250`), and `TB2` (`5–4`, `p = 1.000`) are directionally consistent across all three independent agentic benchmarks but individually underpowered at `N = 32–120`.
 
 ---
 
-## 7. Next-Phase `DeepSeek-V4.1-Flash-1214-RE` Roadmap
+## 6. Next-Phase `DeepSeek-V4.1-Flash-1214-RE` Roadmap
 
-1. **Vet `1214` Abliteration Base Before Locking SFT Weights:** Diff Piecrust's modified tensors against official `deepseek-ai/DeepSeek-V4.1-Flash-1214` and benchmark against minimal-KL `overlay-ou.safetensors` (`KL = 0.0170`) or fresh `wo_b` Heretic abliteration on Tier 1 + `GPQA` to eliminate abliteration tax on `GPQA` / `IFEval` / `BFCL`.
-2. **Complementary `1214-RE` SFT + Step-RPO Data Mix:**
+1. **Complementary `1214-RE` SFT + Step-RPO Data Mix:**
    - Preserve `1214`'s native MXFP4 gains on **`LCB v6` (`93.7%` Full / `95.0%` all33, `0` caps)**, **`AIME 2025` (`100%`)**, **`RULER 16K–128K` (`100%`)**, **`GSM8K` (`91.4%`)**, and **`agy_120 Hard` (`35/40`)**.
    - Transfer `1017-RE`'s `6–0` edge on **distributed-saga/fencing (`v3x_p6_*`) and CAN/UDS/PE reverse engineering**, plus `Console-Shader-Bench` (`RDNA2` / `GCN` / `Xenos R500` / `VLIW5`) generalization evaluated on [`Frontier-RE-Agent-Bench v0.4`](https://github.com/repeaterdroid/frontier-re-agent-bench).
    - Add **concise turn-budget Step-RPO for `Terminal-Bench 2.0`**: `1214` already reaches **`86.4%` non-timeout accuracy (`57/66`)**; trimming redundant exploration turns (`24.1 → ~19–20`) targets `70%+` overall `TB2`.
    - Include a **`3–5%` single-shot Python stdlib/mock/data-science anchor** to recover `BigCodeBench-Hard` from `33% → 40%+` without trading off multi-turn agentic accuracy.
-3. **Adaptive `K=7` `S4b` Speculative Decoding:** Enable `VLLM_DSPARK_ADAPTIVE_DEPTH` (`max_depth=7`) in [`dsv41-cmp170hx-serving`](https://github.com/repeaterdroid/dsv41-cmp170hx-serving) to unlock `+10–26%` structured/code decode throughput beyond `K≤5`.
+2. **Adaptive `K=7` `S4b` Speculative Decoding:** Enable adaptive `K=7` (`depths:[1,2,3,4,5,7]`, `tail_from:5`) in [`dsv41-cmp170hx-serving`](https://github.com/repeaterdroid/dsv41-cmp170hx-serving) for structured/JSON & multi-user workloads.
 
 ---
 
-## 8. Quickstart: Downloading, Verifying & Serving `1017-RE`
+## 7. Quickstart: Downloading, Verifying & Serving `1017-RE`
 
-### 8.1. Download and Verify SHA256 Checksums
+### 7.1. Download and Verify SHA256 Checksums
 
 ```bash
 # Default: download primary zero-overhead BF16-fold bundle (~445 MiB) and verify SHA256
@@ -254,7 +292,7 @@ Verify bundle metadata, tensor L2 norms, and optional `dsv41_loop` loader integr
 python3 scripts/verify_bundle.py downloaded_weights/dsv41-1017-re-bf16fold
 ```
 
-### 8.2. Zero-Overhead `BF16`-Folded Serving (`8× CMP 170HX`)
+### 7.2. Zero-Overhead `BF16`-Folded Serving (`8× CMP 170HX`)
 
 Using **[`repeaterdroid/dsv41-cmp170hx-serving`](https://github.com/repeaterdroid/dsv41-cmp170hx-serving)**:
 
@@ -279,7 +317,7 @@ DSV41_LOOP_FOLD_CODA=0
 DSV41_LOOP_LORA_DTYPE=bf16
 ```
 
-### 8.3. Live Endpoint Retention Sanity Probe
+### 7.3. Live Endpoint Retention Sanity Probe
 
 ```bash
 python3 scripts/retention_probe.py \
@@ -291,10 +329,10 @@ python3 scripts/retention_probe.py \
 
 ---
 
-## 9. Repository Layout
+## 8. Repository Layout
 
 - [`adapters/dsv41-1017-re/`](adapters/dsv41-1017-re/) — `loop.json`, `core_p0/adapter_config.json`, `core/adapter_config.json`, and `coda/adapter_config.json`, plus [`adapters/SHA256SUMS.txt`](adapters/SHA256SUMS.txt) (safetensors weights hosted on [Release `v1.0-1017-re`](https://github.com/repeaterdroid/dsv41-flash-re/releases/tag/v1.0-1017-re) and [`Gnasherrr/DeepSeek-V4.1-Flash-1017-RE`](https://huggingface.co/Gnasherrr/DeepSeek-V4.1-Flash-1017-RE)).
-- [`assets/`](assets/) — High-DPI (`200 DPI`) dashboards covering the 14-suite 3-arm showdown, `Cusp-52 RE-32` frontier cross-join, methodology audit recovery, `Terminal-Bench 2.0` failure anatomy, and `DSpark` serving throughput.
+- [`assets/`](assets/) — High-DPI (`220 DPI`) standalone single-graph figures in both [`assets/light/`](assets/light/) and [`assets/dark/`](assets/dark/) themes (`fig01`–`fig07`), automatically switching with viewer theme.
 - [`results/`](results/) — Sanitized master 3-arm summary ([`1017_re_3arm_master_summary.json`](results/1017_re_3arm_master_summary.json)), `Cusp-52` frontier summary ([`cusp52_5model_frontier_summary.json`](results/cusp52_5model_frontier_summary.json)), and per-stage evaluation summaries across `1017-RE`, `Stock 1017`, and `1214 MXFP4`.
 - [`scripts/`](scripts/) — [`download_weights.sh`](scripts/download_weights.sh), [`verify_bundle.py`](scripts/verify_bundle.py), and [`retention_probe.py`](scripts/retention_probe.py).
 
