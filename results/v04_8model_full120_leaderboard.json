@@ -1,0 +1,485 @@
+{
+  "benchmark": "Frontier-RE-Agent-Bench v0.4 (Full 120/120 \u2014 All 5 Gemini + All 3 Local DeepSeek Arms Complete)",
+  "generated_at_utc": "2026-12-21T23:07:50Z",
+  "canonical_counts": {
+    "overall": 120,
+    "base_75": 75,
+    "diff_45": 45,
+    "tier1_15": 15,
+    "v2_hard_30": 30,
+    "csb_30": 30,
+    "v3_extreme_45": 45
+  },
+  "models": [
+    {
+      "key": "gemini_4_neon_xhigh",
+      "display_name": "Gemini 4 Neon (XHigh)",
+      "kind": "frontier",
+      "overall": {
+        "passed": 103,
+        "done": 120,
+        "total": 120,
+        "pct": 85.83
+      },
+      "base_75": {
+        "passed": 62,
+        "done": 75,
+        "total": 75,
+        "pct": 82.67
+      },
+      "diff_45": {
+        "passed": 41,
+        "done": 45,
+        "total": 45,
+        "pct": 91.11
+      },
+      "tier1_15": {
+        "passed": 15,
+        "done": 15,
+        "total": 15,
+        "pct": 100.0
+      },
+      "v2_hard_30": {
+        "passed": 29,
+        "done": 30,
+        "total": 30,
+        "pct": 96.67
+      },
+      "csb_30": {
+        "passed": 27,
+        "done": 30,
+        "total": 30,
+        "pct": 90.0
+      },
+      "v3_extreme_45": {
+        "passed": 32,
+        "done": 45,
+        "total": 45,
+        "pct": 71.11
+      }
+    },
+    {
+      "key": "gemini_4_carbon_high",
+      "display_name": "Gemini 4 Carbon (High)",
+      "kind": "frontier",
+      "overall": {
+        "passed": 98,
+        "done": 120,
+        "total": 120,
+        "pct": 81.67
+      },
+      "base_75": {
+        "passed": 59,
+        "done": 75,
+        "total": 75,
+        "pct": 78.67
+      },
+      "diff_45": {
+        "passed": 39,
+        "done": 45,
+        "total": 45,
+        "pct": 86.67
+      },
+      "tier1_15": {
+        "passed": 15,
+        "done": 15,
+        "total": 15,
+        "pct": 100.0
+      },
+      "v2_hard_30": {
+        "passed": 29,
+        "done": 30,
+        "total": 30,
+        "pct": 96.67
+      },
+      "csb_30": {
+        "passed": 26,
+        "done": 30,
+        "total": 30,
+        "pct": 86.67
+      },
+      "v3_extreme_45": {
+        "passed": 28,
+        "done": 45,
+        "total": 45,
+        "pct": 62.22
+      }
+    },
+    {
+      "key": "gemini_4_hydrogen_xhigh",
+      "display_name": "Gemini 4 Hydrogen (XHigh)",
+      "kind": "frontier",
+      "overall": {
+        "passed": 86,
+        "done": 120,
+        "total": 120,
+        "pct": 71.67
+      },
+      "base_75": {
+        "passed": 52,
+        "done": 75,
+        "total": 75,
+        "pct": 69.33
+      },
+      "diff_45": {
+        "passed": 34,
+        "done": 45,
+        "total": 45,
+        "pct": 75.56
+      },
+      "tier1_15": {
+        "passed": 14,
+        "done": 15,
+        "total": 15,
+        "pct": 93.33
+      },
+      "v2_hard_30": {
+        "passed": 26,
+        "done": 30,
+        "total": 30,
+        "pct": 86.67
+      },
+      "csb_30": {
+        "passed": 23,
+        "done": 30,
+        "total": 30,
+        "pct": 76.67
+      },
+      "v3_extreme_45": {
+        "passed": 23,
+        "done": 45,
+        "total": 45,
+        "pct": 51.11
+      }
+    },
+    {
+      "key": "gemini_4_helium_xhigh",
+      "display_name": "Gemini 4 Helium (XHigh)",
+      "kind": "frontier",
+      "overall": {
+        "passed": 80,
+        "done": 120,
+        "total": 120,
+        "pct": 66.67
+      },
+      "base_75": {
+        "passed": 48,
+        "done": 75,
+        "total": 75,
+        "pct": 64.0
+      },
+      "diff_45": {
+        "passed": 32,
+        "done": 45,
+        "total": 45,
+        "pct": 71.11
+      },
+      "tier1_15": {
+        "passed": 14,
+        "done": 15,
+        "total": 15,
+        "pct": 93.33
+      },
+      "v2_hard_30": {
+        "passed": 27,
+        "done": 30,
+        "total": 30,
+        "pct": 90.0
+      },
+      "csb_30": {
+        "passed": 22,
+        "done": 30,
+        "total": 30,
+        "pct": 73.33
+      },
+      "v3_extreme_45": {
+        "passed": 17,
+        "done": 45,
+        "total": 45,
+        "pct": 37.78
+      }
+    },
+    {
+      "key": "gemini_4_helium_high",
+      "display_name": "Gemini 4 Helium (High)",
+      "kind": "frontier",
+      "overall": {
+        "passed": 65,
+        "done": 120,
+        "total": 120,
+        "pct": 54.17
+      },
+      "base_75": {
+        "passed": 40,
+        "done": 75,
+        "total": 75,
+        "pct": 53.33
+      },
+      "diff_45": {
+        "passed": 25,
+        "done": 45,
+        "total": 45,
+        "pct": 55.56
+      },
+      "tier1_15": {
+        "passed": 14,
+        "done": 15,
+        "total": 15,
+        "pct": 93.33
+      },
+      "v2_hard_30": {
+        "passed": 25,
+        "done": 30,
+        "total": 30,
+        "pct": 83.33
+      },
+      "csb_30": {
+        "passed": 16,
+        "done": 30,
+        "total": 30,
+        "pct": 53.33
+      },
+      "v3_extreme_45": {
+        "passed": 10,
+        "done": 45,
+        "total": 45,
+        "pct": 22.22
+      }
+    },
+    {
+      "key": "ds_1214_mxfp4_local",
+      "display_name": "DeepSeek-V4.1-Flash-1214 MXFP4 (Local)",
+      "kind": "local",
+      "overall": {
+        "passed": 60,
+        "done": 120,
+        "total": 120,
+        "pct": 50.0
+      },
+      "base_75": {
+        "passed": 34,
+        "done": 75,
+        "total": 75,
+        "pct": 45.33
+      },
+      "diff_45": {
+        "passed": 26,
+        "done": 45,
+        "total": 45,
+        "pct": 57.78
+      },
+      "tier1_15": {
+        "passed": 13,
+        "done": 15,
+        "total": 15,
+        "pct": 86.67
+      },
+      "v2_hard_30": {
+        "passed": 23,
+        "done": 30,
+        "total": 30,
+        "pct": 76.67
+      },
+      "csb_30": {
+        "passed": 19,
+        "done": 30,
+        "total": 30,
+        "pct": 63.33
+      },
+      "v3_extreme_45": {
+        "passed": 5,
+        "done": 45,
+        "total": 45,
+        "pct": 11.11
+      }
+    },
+    {
+      "key": "ds_1017_re_local",
+      "display_name": "DeepSeek-V4.1-Flash-1017-RE (Local)",
+      "kind": "local",
+      "overall": {
+        "passed": 58,
+        "done": 120,
+        "total": 120,
+        "pct": 48.33
+      },
+      "base_75": {
+        "passed": 33,
+        "done": 75,
+        "total": 75,
+        "pct": 44.0
+      },
+      "diff_45": {
+        "passed": 25,
+        "done": 45,
+        "total": 45,
+        "pct": 55.56
+      },
+      "tier1_15": {
+        "passed": 12,
+        "done": 15,
+        "total": 15,
+        "pct": 80.0
+      },
+      "v2_hard_30": {
+        "passed": 21,
+        "done": 30,
+        "total": 30,
+        "pct": 70.0
+      },
+      "csb_30": {
+        "passed": 18,
+        "done": 30,
+        "total": 30,
+        "pct": 60.0
+      },
+      "v3_extreme_45": {
+        "passed": 7,
+        "done": 45,
+        "total": 45,
+        "pct": 15.56
+      }
+    },
+    {
+      "key": "ds_stock_1017_local",
+      "display_name": "DeepSeek-V4.1-Flash-1017 Stock (Local)",
+      "kind": "local",
+      "overall": {
+        "passed": 50,
+        "done": 120,
+        "total": 120,
+        "pct": 41.67
+      },
+      "base_75": {
+        "passed": 32,
+        "done": 75,
+        "total": 75,
+        "pct": 42.67
+      },
+      "diff_45": {
+        "passed": 18,
+        "done": 45,
+        "total": 45,
+        "pct": 40.0
+      },
+      "tier1_15": {
+        "passed": 12,
+        "done": 15,
+        "total": 15,
+        "pct": 80.0
+      },
+      "v2_hard_30": {
+        "passed": 21,
+        "done": 30,
+        "total": 30,
+        "pct": 70.0
+      },
+      "csb_30": {
+        "passed": 11,
+        "done": 30,
+        "total": 30,
+        "pct": 36.67
+      },
+      "v3_extreme_45": {
+        "passed": 6,
+        "done": 45,
+        "total": 45,
+        "pct": 13.33
+      }
+    },
+    {
+      "key": "claude_opus_5_5_partial",
+      "display_name": "Claude Opus 5.5 (diff25)",
+      "kind": "frontier",
+      "overall": {
+        "passed": 25,
+        "done": 25,
+        "total": 120,
+        "pct": 100.0
+      },
+      "base_75": {
+        "passed": 0,
+        "done": 0,
+        "total": 75,
+        "pct": 0.0
+      },
+      "diff_45": {
+        "passed": 25,
+        "done": 25,
+        "total": 45,
+        "pct": 100.0
+      },
+      "tier1_15": {
+        "passed": 0,
+        "done": 0,
+        "total": 15,
+        "pct": 0.0
+      },
+      "v2_hard_30": {
+        "passed": 10,
+        "done": 10,
+        "total": 30,
+        "pct": 100.0
+      },
+      "csb_30": {
+        "passed": 15,
+        "done": 15,
+        "total": 30,
+        "pct": 100.0
+      },
+      "v3_extreme_45": {
+        "passed": 0,
+        "done": 0,
+        "total": 45,
+        "pct": 0.0
+      }
+    },
+    {
+      "key": "claude_sonnet_5_5_part",
+      "display_name": "Claude Sonnet 5.5 (diff22)",
+      "kind": "frontier",
+      "overall": {
+        "passed": 20,
+        "done": 22,
+        "total": 120,
+        "pct": 90.91
+      },
+      "base_75": {
+        "passed": 0,
+        "done": 0,
+        "total": 75,
+        "pct": 0.0
+      },
+      "diff_45": {
+        "passed": 20,
+        "done": 22,
+        "total": 45,
+        "pct": 90.91
+      },
+      "tier1_15": {
+        "passed": 0,
+        "done": 0,
+        "total": 15,
+        "pct": 0.0
+      },
+      "v2_hard_30": {
+        "passed": 8,
+        "done": 9,
+        "total": 30,
+        "pct": 88.89
+      },
+      "csb_30": {
+        "passed": 12,
+        "done": 13,
+        "total": 30,
+        "pct": 92.31
+      },
+      "v3_extreme_45": {
+        "passed": 0,
+        "done": 0,
+        "total": 45,
+        "pct": 0.0
+      }
+    }
+  ]
+}

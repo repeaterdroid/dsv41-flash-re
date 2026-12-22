@@ -1,0 +1,257 @@
+{
+  "arms": {
+    "1017_re": {
+      "v04_full_120": {
+        "passed": 58,
+        "total": 120,
+        "pct": 48.33,
+        "by_tier": {
+          "anchor": {
+            "passed": 12,
+            "total": 15,
+            "pct": 80.0
+          },
+          "hard": {
+            "passed": 32,
+            "total": 45,
+            "pct": 71.11
+          },
+          "extreme": {
+            "passed": 14,
+            "total": 60,
+            "pct": 23.33
+          }
+        }
+      },
+      "v04_diff_45_strict": {
+        "passed": 25,
+        "total": 45,
+        "pct": 55.56
+      },
+      "v04_diff_45_func_opequiv": {
+        "passed": 25,
+        "total": 45,
+        "pct": 55.56
+      },
+      "console_shader_30_strict": {
+        "passed": 18,
+        "total": 30,
+        "pct": 60.0
+      },
+      "console_shader_30_func_opequiv": {
+        "passed": 18,
+        "total": 30,
+        "pct": 60.0
+      }
+    },
+    "stock1017": {
+      "v04_full_120": {
+        "passed": 50,
+        "total": 120,
+        "pct": 41.67,
+        "by_tier": {
+          "anchor": {
+            "passed": 12,
+            "total": 15,
+            "pct": 80.0
+          },
+          "hard": {
+            "passed": 27,
+            "total": 45,
+            "pct": 60.0
+          },
+          "extreme": {
+            "passed": 11,
+            "total": 60,
+            "pct": 18.33
+          }
+        }
+      },
+      "v04_diff_45_strict": {
+        "passed": 18,
+        "total": 45,
+        "pct": 40.0
+      },
+      "v04_diff_45_func_opequiv": {
+        "passed": 19,
+        "total": 45,
+        "pct": 42.22
+      },
+      "console_shader_30_strict": {
+        "passed": 11,
+        "total": 30,
+        "pct": 36.67
+      },
+      "console_shader_30_func_opequiv": {
+        "passed": 12,
+        "total": 30,
+        "pct": 40.0
+      }
+    },
+    "ds1214_mxfp4": {
+      "v04_full_120": {
+        "passed": 60,
+        "total": 120,
+        "pct": 50.0,
+        "by_tier": {
+          "anchor": {
+            "passed": 13,
+            "total": 15,
+            "pct": 86.67
+          },
+          "hard": {
+            "passed": 34,
+            "total": 45,
+            "pct": 75.56
+          },
+          "extreme": {
+            "passed": 13,
+            "total": 60,
+            "pct": 21.67
+          }
+        }
+      },
+      "v04_diff_45_strict": {
+        "passed": 26,
+        "total": 45,
+        "pct": 57.78
+      },
+      "v04_diff_45_func_opequiv": {
+        "passed": 26,
+        "total": 45,
+        "pct": 57.78
+      },
+      "console_shader_30_strict": {
+        "passed": 19,
+        "total": 30,
+        "pct": 63.33
+      },
+      "console_shader_30_func_opequiv": {
+        "passed": 19,
+        "total": 30,
+        "pct": 63.33
+      }
+    }
+  },
+  "paired": {
+    "1017_re_vs_stock1017_v04_full_120": {
+      "wins": 13,
+      "losses": 5,
+      "mcnemar_p": 0.096252
+    },
+    "1017_re_vs_stock1017_v04_diff_45": {
+      "wins": 9,
+      "losses": 2,
+      "mcnemar_p": 0.06543
+    },
+    "1017_re_vs_stock1017_console_shader_30": {
+      "wins": 9,
+      "losses": 2,
+      "mcnemar_p": 0.06543
+    },
+    "ds1214_mxfp4_vs_1017_re_v04_full_120": {
+      "wins": 10,
+      "losses": 8,
+      "mcnemar_p": 0.814529
+    },
+    "ds1214_mxfp4_vs_1017_re_v04_diff_45": {
+      "wins": 5,
+      "losses": 4,
+      "mcnemar_p": 1.0
+    },
+    "ds1214_mxfp4_vs_1017_re_console_shader_30": {
+      "wins": 5,
+      "losses": 4,
+      "mcnemar_p": 1.0
+    },
+    "ds1214_mxfp4_vs_stock1017_v04_full_120": {
+      "wins": 16,
+      "losses": 6,
+      "mcnemar_p": 0.052479
+    },
+    "ds1214_mxfp4_vs_stock1017_v04_diff_45": {
+      "wins": 12,
+      "losses": 4,
+      "mcnemar_p": 0.076813
+    },
+    "ds1214_mxfp4_vs_stock1017_console_shader_30": {
+      "wins": 12,
+      "losses": 4,
+      "mcnemar_p": 0.076813
+    }
+  },
+  "console_shader_by_generation_strict": {
+    "1017_re": {
+      "rdna2_12": {
+        "passed": 7,
+        "total": 12,
+        "ps5_6": 3,
+        "xsx_6": 4,
+        "pct": 58.33
+      },
+      "gcn124_12": {
+        "passed": 8,
+        "total": 12,
+        "pct": 66.67
+      },
+      "x360_r600_6": {
+        "passed": 3,
+        "total": 6,
+        "pct": 50.0
+      },
+      "overall_30": {
+        "passed": 18,
+        "total": 30,
+        "pct": 60.0
+      }
+    },
+    "stock1017": {
+      "rdna2_12": {
+        "passed": 6,
+        "total": 12,
+        "ps5_6": 4,
+        "xsx_6": 2,
+        "pct": 50.0
+      },
+      "gcn124_12": {
+        "passed": 2,
+        "total": 12,
+        "pct": 16.67
+      },
+      "x360_r600_6": {
+        "passed": 3,
+        "total": 6,
+        "pct": 50.0
+      },
+      "overall_30": {
+        "passed": 11,
+        "total": 30,
+        "pct": 36.67
+      }
+    },
+    "ds1214_mxfp4": {
+      "rdna2_12": {
+        "passed": 10,
+        "total": 12,
+        "ps5_6": 5,
+        "xsx_6": 5,
+        "pct": 83.33
+      },
+      "gcn124_12": {
+        "passed": 8,
+        "total": 12,
+        "pct": 66.67
+      },
+      "x360_r600_6": {
+        "passed": 1,
+        "total": 6,
+        "pct": 16.67
+      },
+      "overall_30": {
+        "passed": 19,
+        "total": 30,
+        "pct": 63.33
+      }
+    }
+  }
+}

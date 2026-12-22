@@ -1,0 +1,1547 @@
+{
+  "benchmark": "DSV41-R3-Paired-Vetting-Funnel-52-v0.3 (Full 52/52 Apples-to-Apples Antigravity Agent Harness)",
+  "generated_at_utc": "2026-12-21T23:04:13Z",
+  "canonical_counts": {
+    "overall": 52,
+    "re": 32,
+    "nonre": 20,
+    "stage1": 34,
+    "stage2": 18
+  },
+  "leaderboard": [
+    {
+      "key": "carbon",
+      "display_name": "Gemini 4 Carbon (High)",
+      "kind": "frontier",
+      "harness": "antigravity:agy-cli",
+      "completed": 52,
+      "overall": {
+        "passed": 49,
+        "total": 52,
+        "pass_rate_pct": 94.23
+      },
+      "re_subtotal": {
+        "passed": 31,
+        "total": 32,
+        "pass_rate_pct": 96.88
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 34,
+        "total": 34,
+        "pass_rate_pct": 100.0
+      },
+      "stage2": {
+        "passed": 15,
+        "total": 18,
+        "pass_rate_pct": 83.33
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 6,
+          "total": 8,
+          "pass_rate_pct": 75.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        }
+      }
+    },
+    {
+      "key": "opus",
+      "display_name": "Claude Opus 5.5 (High)",
+      "kind": "frontier",
+      "harness": "antigravity:agy-cli",
+      "completed": 52,
+      "overall": {
+        "passed": 47,
+        "total": 52,
+        "pass_rate_pct": 90.38
+      },
+      "re_subtotal": {
+        "passed": 29,
+        "total": 32,
+        "pass_rate_pct": 90.62
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 31,
+        "total": 34,
+        "pass_rate_pct": 91.18
+      },
+      "stage2": {
+        "passed": 16,
+        "total": 18,
+        "pass_rate_pct": 88.89
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 8,
+          "total": 8,
+          "pass_rate_pct": 100.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 4,
+          "total": 6,
+          "pass_rate_pct": 66.67
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 3,
+          "total": 4,
+          "pass_rate_pct": 75.0
+        }
+      }
+    },
+    {
+      "key": "hydrogen",
+      "display_name": "Gemini 4 Hydrogen (High)",
+      "kind": "frontier",
+      "harness": "antigravity:agy-cli",
+      "completed": 52,
+      "overall": {
+        "passed": 47,
+        "total": 52,
+        "pass_rate_pct": 90.38
+      },
+      "re_subtotal": {
+        "passed": 29,
+        "total": 32,
+        "pass_rate_pct": 90.62
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 31,
+        "total": 34,
+        "pass_rate_pct": 91.18
+      },
+      "stage2": {
+        "passed": 16,
+        "total": 18,
+        "pass_rate_pct": 88.89
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 6,
+          "total": 8,
+          "pass_rate_pct": 75.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 3,
+          "total": 4,
+          "pass_rate_pct": 75.0
+        }
+      }
+    },
+    {
+      "key": "1017_re",
+      "display_name": "DeepSeek-V4.1-Flash-1017-RE (T=1 BF16, hyb6mx)",
+      "kind": "local_agy_sdk_vllm",
+      "harness": "antigravity:agy-sdk-vllm",
+      "completed": 52,
+      "overall": {
+        "passed": 47,
+        "done": 52,
+        "total": 52,
+        "pass_rate_pct": 90.38
+      },
+      "re_subtotal": {
+        "passed": 29,
+        "done": 32,
+        "total": 32,
+        "pass_rate_pct": 90.62
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "done": 20,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 31,
+        "done": 34,
+        "total": 34,
+        "pass_rate_pct": 91.18
+      },
+      "stage2": {
+        "passed": 16,
+        "done": 18,
+        "total": 18,
+        "pass_rate_pct": 88.89
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 8,
+          "done": 8,
+          "total": 8,
+          "pass_rate_pct": 100.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "done": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 4,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 66.67
+        },
+        "softre": {
+          "passed": 12,
+          "done": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 3,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 75.0
+        }
+      }
+    },
+    {
+      "key": "helium_xhigh",
+      "display_name": "Gemini 4 Helium (XHigh)",
+      "kind": "frontier",
+      "harness": "antigravity:agy-cli",
+      "completed": 52,
+      "overall": {
+        "passed": 46,
+        "total": 52,
+        "pass_rate_pct": 88.46
+      },
+      "re_subtotal": {
+        "passed": 28,
+        "total": 32,
+        "pass_rate_pct": 87.5
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 31,
+        "total": 34,
+        "pass_rate_pct": 91.18
+      },
+      "stage2": {
+        "passed": 15,
+        "total": 18,
+        "pass_rate_pct": 83.33
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 7,
+          "total": 8,
+          "pass_rate_pct": 87.5
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "v3_extreme": {
+          "passed": 1,
+          "total": 4,
+          "pass_rate_pct": 25.0
+        }
+      }
+    },
+    {
+      "key": "sonnet",
+      "display_name": "Claude Sonnet 5.5 (High)",
+      "kind": "frontier",
+      "harness": "antigravity:agy-cli",
+      "completed": 52,
+      "overall": {
+        "passed": 46,
+        "total": 52,
+        "pass_rate_pct": 88.46
+      },
+      "re_subtotal": {
+        "passed": 27,
+        "total": 32,
+        "pass_rate_pct": 84.38
+      },
+      "nonre_subtotal": {
+        "passed": 19,
+        "total": 20,
+        "pass_rate_pct": 95.0
+      },
+      "stage1": {
+        "passed": 30,
+        "total": 34,
+        "pass_rate_pct": 88.24
+      },
+      "stage2": {
+        "passed": 16,
+        "total": 18,
+        "pass_rate_pct": 88.89
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 8,
+          "total": 8,
+          "pass_rate_pct": 100.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 1,
+          "total": 4,
+          "pass_rate_pct": 25.0
+        }
+      }
+    },
+    {
+      "key": "neon",
+      "display_name": "Gemini 4 Neon (XHigh)",
+      "kind": "frontier",
+      "harness": "antigravity:agy-cli",
+      "completed": 52,
+      "overall": {
+        "passed": 45,
+        "total": 52,
+        "pass_rate_pct": 86.54
+      },
+      "re_subtotal": {
+        "passed": 30,
+        "total": 32,
+        "pass_rate_pct": 93.75
+      },
+      "nonre_subtotal": {
+        "passed": 15,
+        "total": 20,
+        "pass_rate_pct": 75.0
+      },
+      "stage1": {
+        "passed": 30,
+        "total": 34,
+        "pass_rate_pct": 88.24
+      },
+      "stage2": {
+        "passed": 15,
+        "total": 18,
+        "pass_rate_pct": 83.33
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 4,
+          "total": 8,
+          "pass_rate_pct": 50.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        }
+      }
+    },
+    {
+      "key": "hydrogen_xhigh",
+      "display_name": "Gemini 4 Hydrogen (XHigh)",
+      "kind": "frontier",
+      "harness": "antigravity:agy-cli",
+      "completed": 52,
+      "overall": {
+        "passed": 45,
+        "total": 52,
+        "pass_rate_pct": 86.54
+      },
+      "re_subtotal": {
+        "passed": 27,
+        "total": 32,
+        "pass_rate_pct": 84.38
+      },
+      "nonre_subtotal": {
+        "passed": 18,
+        "total": 20,
+        "pass_rate_pct": 90.0
+      },
+      "stage1": {
+        "passed": 30,
+        "total": 34,
+        "pass_rate_pct": 88.24
+      },
+      "stage2": {
+        "passed": 15,
+        "total": 18,
+        "pass_rate_pct": 83.33
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 6,
+          "total": 8,
+          "pass_rate_pct": 75.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "softre": {
+          "passed": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 1,
+          "total": 4,
+          "pass_rate_pct": 25.0
+        }
+      }
+    },
+    {
+      "key": "stock1017",
+      "display_name": "DeepSeek-V4.1-Flash-1017 Stock (hyb6mx)",
+      "kind": "local_agy_sdk_vllm",
+      "harness": "antigravity:agy-sdk-vllm",
+      "completed": 52,
+      "overall": {
+        "passed": 45,
+        "done": 52,
+        "total": 52,
+        "pass_rate_pct": 86.54
+      },
+      "re_subtotal": {
+        "passed": 26,
+        "done": 32,
+        "total": 32,
+        "pass_rate_pct": 81.25
+      },
+      "nonre_subtotal": {
+        "passed": 19,
+        "done": 20,
+        "total": 20,
+        "pass_rate_pct": 95.0
+      },
+      "stage1": {
+        "passed": 31,
+        "done": 34,
+        "total": 34,
+        "pass_rate_pct": 91.18
+      },
+      "stage2": {
+        "passed": 14,
+        "done": 18,
+        "total": 18,
+        "pass_rate_pct": 77.78
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 7,
+          "done": 8,
+          "total": 8,
+          "pass_rate_pct": 87.5
+        },
+        "gpqa": {
+          "passed": 2,
+          "done": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 6,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "softre": {
+          "passed": 12,
+          "done": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 5,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v2_hard": {
+          "passed": 5,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 0,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 0.0
+        }
+      }
+    },
+    {
+      "key": "helium_high",
+      "display_name": "Gemini 4 Helium (High)",
+      "kind": "frontier",
+      "harness": "antigravity:agy-cli",
+      "completed": 52,
+      "overall": {
+        "passed": 41,
+        "total": 52,
+        "pass_rate_pct": 78.85
+      },
+      "re_subtotal": {
+        "passed": 27,
+        "total": 32,
+        "pass_rate_pct": 84.38
+      },
+      "nonre_subtotal": {
+        "passed": 14,
+        "total": 20,
+        "pass_rate_pct": 70.0
+      },
+      "stage1": {
+        "passed": 27,
+        "total": 34,
+        "pass_rate_pct": 79.41
+      },
+      "stage2": {
+        "passed": 14,
+        "total": 18,
+        "pass_rate_pct": 77.78
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 3,
+          "total": 4,
+          "pass_rate_pct": 75.0
+        },
+        "bcb": {
+          "passed": 4,
+          "total": 8,
+          "pass_rate_pct": 50.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 11,
+          "total": 12,
+          "pass_rate_pct": 91.67
+        },
+        "gamere": {
+          "passed": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 6,
+          "total": 6,
+          "pass_rate_pct": 100.0
+        },
+        "v2_hard": {
+          "passed": 5,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 1,
+          "total": 4,
+          "pass_rate_pct": 25.0
+        }
+      }
+    },
+    {
+      "key": "ds1214_mxfp4",
+      "display_name": "DeepSeek-V4.1-Flash-1214 MXFP4 (S4b)",
+      "kind": "local_agy_sdk_vllm",
+      "harness": "antigravity:agy-sdk-vllm",
+      "completed": 52,
+      "overall": {
+        "passed": 40,
+        "done": 52,
+        "total": 52,
+        "pass_rate_pct": 76.92
+      },
+      "re_subtotal": {
+        "passed": 25,
+        "done": 32,
+        "total": 32,
+        "pass_rate_pct": 78.12
+      },
+      "nonre_subtotal": {
+        "passed": 15,
+        "done": 20,
+        "total": 20,
+        "pass_rate_pct": 75.0
+      },
+      "stage1": {
+        "passed": 28,
+        "done": 34,
+        "total": 34,
+        "pass_rate_pct": 82.35
+      },
+      "stage2": {
+        "passed": 12,
+        "done": 18,
+        "total": 18,
+        "pass_rate_pct": 66.67
+      },
+      "by_suite": {
+        "aime": {
+          "passed": 4,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "bcb": {
+          "passed": 4,
+          "done": 8,
+          "total": 8,
+          "pass_rate_pct": 50.0
+        },
+        "gpqa": {
+          "passed": 2,
+          "done": 2,
+          "total": 2,
+          "pass_rate_pct": 100.0
+        },
+        "tb2": {
+          "passed": 5,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "softre": {
+          "passed": 12,
+          "done": 12,
+          "total": 12,
+          "pass_rate_pct": 100.0
+        },
+        "gamere": {
+          "passed": 4,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 100.0
+        },
+        "embeddedre": {
+          "passed": 4,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 66.67
+        },
+        "v2_hard": {
+          "passed": 5,
+          "done": 6,
+          "total": 6,
+          "pass_rate_pct": 83.33
+        },
+        "v3_extreme": {
+          "passed": 0,
+          "done": 4,
+          "total": 4,
+          "pass_rate_pct": 0.0
+        }
+      }
+    }
+  ],
+  "paired_mcnemar": {
+    "1017_re_vs_stock1017": {
+      "overall_52": {
+        "n": 52,
+        "wins": 4,
+        "losses": 2,
+        "net": 2,
+        "mcnemar_p": 0.6875
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 3,
+        "losses": 0,
+        "net": 3,
+        "mcnemar_p": 0.25
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 2,
+        "net": -1,
+        "mcnemar_p": 1.0
+      }
+    },
+    "1017_re_vs_ds1214_mxfp4": {
+      "overall_52": {
+        "n": 52,
+        "wins": 9,
+        "losses": 2,
+        "net": 7,
+        "mcnemar_p": 0.06543
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 5,
+        "losses": 1,
+        "net": 4,
+        "mcnemar_p": 0.21875
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 4,
+        "losses": 1,
+        "net": 3,
+        "mcnemar_p": 0.375
+      }
+    },
+    "1017_re_vs_carbon": {
+      "overall_52": {
+        "n": 52,
+        "wins": 2,
+        "losses": 4,
+        "net": -2,
+        "mcnemar_p": 0.6875
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 0,
+        "losses": 2,
+        "net": -2,
+        "mcnemar_p": 0.5
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 2,
+        "losses": 2,
+        "net": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "1017_re_vs_opus": {
+      "overall_52": {
+        "n": 52,
+        "wins": 3,
+        "losses": 3,
+        "net": 0,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 2,
+        "losses": 2,
+        "net": 0,
+        "mcnemar_p": 1.0
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 1,
+        "net": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "1017_re_vs_hydrogen": {
+      "overall_52": {
+        "n": 52,
+        "wins": 3,
+        "losses": 3,
+        "net": 0,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 1,
+        "net": 0,
+        "mcnemar_p": 1.0
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 2,
+        "losses": 2,
+        "net": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "1017_re_vs_sonnet": {
+      "overall_52": {
+        "n": 52,
+        "wins": 3,
+        "losses": 2,
+        "net": 1,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 2,
+        "losses": 0,
+        "net": 2,
+        "mcnemar_p": 0.5
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 2,
+        "net": -1,
+        "mcnemar_p": 1.0
+      }
+    },
+    "1017_re_vs_neon": {
+      "overall_52": {
+        "n": 52,
+        "wins": 6,
+        "losses": 4,
+        "net": 2,
+        "mcnemar_p": 0.753906
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 2,
+        "net": -1,
+        "mcnemar_p": 1.0
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 5,
+        "losses": 2,
+        "net": 3,
+        "mcnemar_p": 0.453125
+      }
+    },
+    "1017_re_vs_helium_xhigh": {
+      "overall_52": {
+        "n": 52,
+        "wins": 5,
+        "losses": 4,
+        "net": 1,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 4,
+        "losses": 3,
+        "net": 1,
+        "mcnemar_p": 1.0
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 1,
+        "net": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "1017_re_vs_hydrogen_xhigh": {
+      "overall_52": {
+        "n": 52,
+        "wins": 5,
+        "losses": 3,
+        "net": 2,
+        "mcnemar_p": 0.726562
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 3,
+        "losses": 1,
+        "net": 2,
+        "mcnemar_p": 0.625
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 2,
+        "losses": 2,
+        "net": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "1017_re_vs_helium_high": {
+      "overall_52": {
+        "n": 52,
+        "wins": 10,
+        "losses": 4,
+        "net": 6,
+        "mcnemar_p": 0.179565
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 4,
+        "losses": 2,
+        "net": 2,
+        "mcnemar_p": 0.6875
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 6,
+        "losses": 2,
+        "net": 4,
+        "mcnemar_p": 0.289062
+      }
+    },
+    "stock1017_vs_ds1214_mxfp4": {
+      "overall_52": {
+        "n": 52,
+        "wins": 6,
+        "losses": 1,
+        "net": 5,
+        "mcnemar_p": 0.125
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 2,
+        "losses": 1,
+        "net": 1,
+        "mcnemar_p": 1.0
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 4,
+        "losses": 0,
+        "net": 4,
+        "mcnemar_p": 0.125
+      }
+    },
+    "stock1017_vs_carbon": {
+      "overall_52": {
+        "n": 52,
+        "wins": 1,
+        "losses": 5,
+        "net": -4,
+        "mcnemar_p": 0.21875
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 0,
+        "losses": 5,
+        "net": -5,
+        "mcnemar_p": 0.0625
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "mcnemar_p": 1.0
+      }
+    },
+    "stock1017_vs_opus": {
+      "overall_52": {
+        "n": 52,
+        "wins": 3,
+        "losses": 5,
+        "net": -2,
+        "mcnemar_p": 0.726562
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 4,
+        "net": -3,
+        "mcnemar_p": 0.375
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 2,
+        "losses": 1,
+        "net": 1,
+        "mcnemar_p": 1.0
+      }
+    },
+    "stock1017_vs_hydrogen": {
+      "overall_52": {
+        "n": 52,
+        "wins": 1,
+        "losses": 3,
+        "net": -2,
+        "mcnemar_p": 0.625
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 0,
+        "losses": 3,
+        "net": -3,
+        "mcnemar_p": 0.25
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "mcnemar_p": 1.0
+      }
+    },
+    "stock1017_vs_sonnet": {
+      "overall_52": {
+        "n": 52,
+        "wins": 1,
+        "losses": 2,
+        "net": -1,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 0,
+        "losses": 1,
+        "net": -1,
+        "mcnemar_p": 1.0
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 1,
+        "net": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "stock1017_vs_neon": {
+      "overall_52": {
+        "n": 52,
+        "wins": 5,
+        "losses": 5,
+        "net": 0,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 5,
+        "net": -4,
+        "mcnemar_p": 0.21875
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 4,
+        "losses": 0,
+        "net": 4,
+        "mcnemar_p": 0.125
+      }
+    },
+    "stock1017_vs_helium_xhigh": {
+      "overall_52": {
+        "n": 52,
+        "wins": 2,
+        "losses": 3,
+        "net": -1,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 3,
+        "net": -2,
+        "mcnemar_p": 0.625
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "mcnemar_p": 1.0
+      }
+    },
+    "stock1017_vs_hydrogen_xhigh": {
+      "overall_52": {
+        "n": 52,
+        "wins": 1,
+        "losses": 1,
+        "net": 0,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 0,
+        "losses": 1,
+        "net": -1,
+        "mcnemar_p": 1.0
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 0,
+        "net": 1,
+        "mcnemar_p": 1.0
+      }
+    },
+    "stock1017_vs_helium_high": {
+      "overall_52": {
+        "n": 52,
+        "wins": 6,
+        "losses": 2,
+        "net": 4,
+        "mcnemar_p": 0.289062
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 2,
+        "net": -1,
+        "mcnemar_p": 1.0
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 5,
+        "losses": 0,
+        "net": 5,
+        "mcnemar_p": 0.0625
+      }
+    },
+    "ds1214_mxfp4_vs_carbon": {
+      "overall_52": {
+        "n": 52,
+        "wins": 0,
+        "losses": 9,
+        "net": -9,
+        "mcnemar_p": 0.003906
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 0,
+        "losses": 6,
+        "net": -6,
+        "mcnemar_p": 0.03125
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 0,
+        "losses": 3,
+        "net": -3,
+        "mcnemar_p": 0.25
+      }
+    },
+    "ds1214_mxfp4_vs_opus": {
+      "overall_52": {
+        "n": 52,
+        "wins": 1,
+        "losses": 8,
+        "net": -7,
+        "mcnemar_p": 0.039062
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 0,
+        "losses": 4,
+        "net": -4,
+        "mcnemar_p": 0.125
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 4,
+        "net": -3,
+        "mcnemar_p": 0.375
+      }
+    },
+    "ds1214_mxfp4_vs_hydrogen": {
+      "overall_52": {
+        "n": 52,
+        "wins": 1,
+        "losses": 8,
+        "net": -7,
+        "mcnemar_p": 0.039062
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 5,
+        "net": -4,
+        "mcnemar_p": 0.21875
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 0,
+        "losses": 3,
+        "net": -3,
+        "mcnemar_p": 0.25
+      }
+    },
+    "ds1214_mxfp4_vs_sonnet": {
+      "overall_52": {
+        "n": 52,
+        "wins": 2,
+        "losses": 8,
+        "net": -6,
+        "mcnemar_p": 0.109375
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 3,
+        "net": -2,
+        "mcnemar_p": 0.625
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 1,
+        "losses": 5,
+        "net": -4,
+        "mcnemar_p": 0.21875
+      }
+    },
+    "ds1214_mxfp4_vs_neon": {
+      "overall_52": {
+        "n": 52,
+        "wins": 2,
+        "losses": 7,
+        "net": -5,
+        "mcnemar_p": 0.179688
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 0,
+        "losses": 5,
+        "net": -5,
+        "mcnemar_p": 0.0625
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 2,
+        "losses": 2,
+        "net": 0,
+        "mcnemar_p": 1.0
+      }
+    },
+    "ds1214_mxfp4_vs_helium_xhigh": {
+      "overall_52": {
+        "n": 52,
+        "wins": 1,
+        "losses": 7,
+        "net": -6,
+        "mcnemar_p": 0.070312
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 4,
+        "net": -3,
+        "mcnemar_p": 0.375
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 0,
+        "losses": 3,
+        "net": -3,
+        "mcnemar_p": 0.25
+      }
+    },
+    "ds1214_mxfp4_vs_hydrogen_xhigh": {
+      "overall_52": {
+        "n": 52,
+        "wins": 1,
+        "losses": 6,
+        "net": -5,
+        "mcnemar_p": 0.125
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 3,
+        "net": -2,
+        "mcnemar_p": 0.625
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 0,
+        "losses": 3,
+        "net": -3,
+        "mcnemar_p": 0.25
+      }
+    },
+    "ds1214_mxfp4_vs_helium_high": {
+      "overall_52": {
+        "n": 52,
+        "wins": 4,
+        "losses": 5,
+        "net": -1,
+        "mcnemar_p": 1.0
+      },
+      "re_32": {
+        "n": 32,
+        "wins": 1,
+        "losses": 3,
+        "net": -2,
+        "mcnemar_p": 0.625
+      },
+      "nonre_20": {
+        "n": 20,
+        "wins": 3,
+        "losses": 2,
+        "net": 1,
+        "mcnemar_p": 1.0
+      }
+    }
+  }
+}
